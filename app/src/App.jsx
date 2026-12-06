@@ -1,8 +1,5 @@
 import React from 'react'
-import confetti from 'canvas-confetti' // Error: missing dependency in package.json
 import { AlertTriangle, CheckCircle2, Globe, Lock, Server, Terminal } from 'lucide-react'
-
-confetti()
 
 export default function App() {
   const appTitle = import.meta.env.VITE_APP_TITLE
