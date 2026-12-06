@@ -1,8 +1,6 @@
-# Vercel Deployment Demo — Hestia Cloud Monitor
+# vercel-deploy-demo
 
-Demonstration repository for **English for TIK — UAS Speaking Test**  
-**Muhammad Ridwan** (CCIT 1B / Group 11 Hestia)
+Minimal Next.js application for demonstrating Vercel deployment and troubleshooting.
 
-## Structure
-- `./app` — Vite + React frontend application (set **Root Directory** to `app` in Vercel)
-- Requires environment variable: `VITE_APP_TITLE`
+- Root Directory: `app`
+- Environment Variable: `NEXT_PUBLIC_APP_TITLE`
