@@ -1,9 +1,6 @@
-import axios from 'axios';
-
 export const dynamic = 'force-dynamic';
 
 export default function Home() {
-  const _client = axios;
   const appTitle = process.env.NEXT_PUBLIC_APP_TITLE;
 
   if (!appTitle) {
